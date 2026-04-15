@@ -1,0 +1,1 @@
+# Clase-interactiva-integracion-por-sust-trigonometrica_IMult
